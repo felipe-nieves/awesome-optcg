@@ -161,6 +161,8 @@ Used to register for official events.
 
 [Limitless TCG](https://onepiece.limitlesstcg.com/) - Search cards by number 
 
+[CardZ Marketcap](https://cardzmarketcap.com) - Market cap index for graded One Piece and Pokemon cards (PSA 10 price times PSA 10 population), updated daily
+
 ### Reddit 
 
 [r/OnePieceTCG](https://www.reddit.com/r/OnePieceTCG/)
